@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember &amp; Tide — a duelist's ledger</title>
+<meta name="description" content="An original turn-based card duelling game: three duels against the Ledger Court, four suits, resonance combos and a full-page bonus. Keyboard and mouse, no network.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./src/style.css">
+<style>
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<main id="app" aria-label="Ember and Tide card duelling game"></main>
+<p id="status" role="status" aria-live="polite"></p>
+<noscript><p style="color:#f3e9d2;font-family:sans-serif;padding:2em">Ember &amp; Tide needs JavaScript to shuffle the ledger.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
